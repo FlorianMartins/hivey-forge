@@ -1,13 +1,13 @@
 // GENERATED FILE — do not edit by hand.
 // Written by `npm run models` (scripts/update-models.mjs); a scheduled workflow commits the diff.
-// 464 priced models. Tuples: [id, name, vendor, context, $/M in, $/M out, $/M cached-in].
+// 463 priced models. Tuples: [id, name, vendor, context, $/M in, $/M out, $/M cached-in].
 //
 // A model that is absent from this table is reported as "unknown cost" rather than guessed: a
 // wrong price silently spends someone's budget.
 
 import type { Price } from "./pricing.js";
 
-export const GENERATED_AT = "2026-11-28";
+export const GENERATED_AT = "2026-11-29";
 
 export type ModelRow = [string, string, string, number, number, number, number];
 
@@ -21,7 +21,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["~deepseek/deepseek-v4-flash-latest","DeepSeek V4 Flash Latest","~deepseek",1048576,0.0453,0.136,0.0014],
   ["~google/gemini-flash-latest","Gemini Flash Latest","~google",1048576,1.5,7.5,0.075],
   ["~google/gemini-pro-latest","Gemini Pro Latest","~google",1048576,2,10,0.1],
-  ["~moonshotai/kimi-latest","Kimi Latest","~moonshotai",1048576,0.1824,10.6722,0.18],
+  ["~moonshotai/kimi-latest","Kimi Latest","~moonshotai",1048576,0.1453,12.2894,0.14],
   ["~openai/gpt-astra-latest","GPT Astra Latest","~openai",1050000,8,40,0.4],
   ["~openai/gpt-luna-latest","GPT Luna Latest","~openai",1050000,0.1,0.5,0.01],
   ["~openai/gpt-mini-latest","GPT Mini Latest","~openai",400000,0.75,4.5,0.075],
@@ -89,15 +89,15 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["deepseek/deepseek-chat","DeepSeek V3","deepseek",163840,0.2574,1.0287,0],
   ["deepseek/deepseek-chat-v3-0324","DeepSeek V3 0324","deepseek",163840,0.25,1,0],
   ["deepseek/deepseek-chat-v3.1","DeepSeek V3.1","deepseek",163840,0.25,0.95,0.13],
-  ["deepseek/deepseek-r1-0528","R1 0528","deepseek",163840,0.571,2.286,0],
+  ["deepseek/deepseek-r1-0528","R1 0528","deepseek",163840,0.5,2.18,0],
   ["deepseek/deepseek-v3.1-terminus","DeepSeek V3.1 Terminus","deepseek",163840,0.27,1,0],
   ["deepseek/deepseek-v3.2","DeepSeek V3.2","deepseek",163840,0.26,0.38,0.13],
   ["deepseek/deepseek-v3.2-exp","DeepSeek V3.2 Exp","deepseek",163840,0.27,0.41,0],
   ["deepseek/deepseek-v4-flash","DeepSeek V4 Flash 0423","deepseek",1048576,0.09,0.18,0.018],
-  ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.0456,0.3,0.035],
+  ["deepseek/deepseek-v4-flash-0731","DeepSeek V4 Flash 0731","deepseek",1048576,0.0456,0.27,0.035],
   ["deepseek/deepseek-v4-flash-0731:batch","DeepSeek V4 Flash 0731 (batch)","deepseek",1048576,0.048,0.144,0.012],
   ["deepseek/deepseek-v4-flash-vision-exp","DeepSeek V4 Flash Vision Exp","deepseek",1048576,0.2156,0.6468,0.0069],
-  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.2993,1.5358,0.24],
+  ["deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1048576,0.89,1.5069,0.2],
   ["deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1048576,0.0999,5,0.0999],
   ["deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",1048576,0.051,0.567,0.018],
   ["deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",1048576,0.15,0.6,0.003],
@@ -216,14 +216,13 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["mistralai/voxtral-small-24b-2507","Voxtral Small 24B 2507","mistralai",32768,0.1,0.3,0.01],
   ["moondream/moondream3-preview","Moondream 3 Preview","moondream",32000,0.3,2.5,0],
   ["moondream/moondream3.1-9b-a2b","Moondream 3.1","moondream",32000,0.3,2.5,0],
-  ["moonshotai/kimi-k2","Kimi K2 0711","moonshotai",131072,0.57,2.3,0],
   ["moonshotai/kimi-k2-0905","Kimi K2 0905","moonshotai",262144,0.6,2.5,0],
   ["moonshotai/kimi-k2.5","Kimi K2.5","moonshotai",262144,0.6,3,0],
   ["moonshotai/kimi-k2.6","Kimi K2.6","moonshotai",262144,0.65,3.41,0.15],
   ["moonshotai/kimi-k2.7-code","Kimi K2.7 Code","moonshotai",262144,0.6,3,0.12],
   ["moonshotai/kimi-k3","Kimi K3","moonshotai",1048576,0.192,16,0.182],
   ["moonshotai/kimi-k3:batch","Kimi K3 (batch)","moonshotai",1048576,2.28,11.4,0.228],
-  ["moonshotai/kimi-k3.1-pro","Kimi K3.1 Pro","moonshotai",1048576,0.2403,8.4023,0.2],
+  ["moonshotai/kimi-k3.1-pro","Kimi K3.1 Pro","moonshotai",1048576,0.253,8.8,0.18],
   ["moonshotai/kimi-k3.1-pro:batch","Kimi K3.1 Pro (batch)","moonshotai",1048576,0.372,5.583,0.1],
   ["morph/morph-v3-fast","Morph V3 Fast","morph",262144,0.8,1.2,0],
   ["morph/morph-v3-fast:batch","Morph V3 Fast (batch)","morph",81920,0.4,0.6,0],
@@ -237,7 +236,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["nvidia/nemotron-3-nano-30b-a3b","Nemotron 3 Nano 30B A3B","nvidia",262144,0.06,0.24,0.012],
   ["nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free","Nemotron 3 Nano Omni (free)","nvidia",256000,0,0,0],
   ["nvidia/nemotron-3-super-120b-a12b","Nemotron 3 Super","nvidia",262144,0.075,0.4,0],
-  ["nvidia/nemotron-3-ultra-550b-a55b","Nemotron 3 Ultra","nvidia",262144,0.5,2.2,0.1],
+  ["nvidia/nemotron-3-ultra-550b-a55b","Nemotron 3 Ultra","nvidia",262144,0.5,2.15,0.1],
   ["nvidia/nemotron-3-ultra-550b-a55b:free","Nemotron 3 Ultra (free)","nvidia",1000000,0,0,0],
   ["nvidia/nemotron-3.5-content-safety","Nemotron 3.5 Content Safety","nvidia",131072,0.2,0.2,0],
   ["nvidia/nemotron-3.5-lightning","Nemotron 3.5 Lightning","nvidia",1048576,0.05,0.2,0.01],
@@ -342,7 +341,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["openai/gpt-chat-latest","GPT Chat Latest","openai",400000,5,30,0.5],
   ["openai/gpt-oss-120b","gpt-oss-120b","openai",131072,0.05,0.25,0.05],
   ["openai/gpt-oss-120b:batch","gpt-oss-120b (batch)","openai",131072,0.0296,0.136,0],
-  ["openai/gpt-oss-20b","gpt-oss-20b","openai",131072,0.03,0.13,0.03],
+  ["openai/gpt-oss-20b","gpt-oss-20b","openai",131072,0.075,0.3,0.0375],
   ["openai/gpt-oss-20b:batch","gpt-oss-20b (batch)","openai",131072,0.024,0.112,0],
   ["openai/gpt-oss-safeguard-20b","gpt-oss-safeguard-20b","openai",131072,0.075,0.3,0.0375],
   ["openai/o3","o3","openai",200000,2,8,0.5],
@@ -405,7 +404,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["qwen/qwen4-max","Qwen4 Max","qwen",1000000,1.425,4.275,0.0713],
   ["radixark/daisyrose-27b","DaisyRose 27B","radixark",262144,0.15,1.875,0.0375],
   ["recursive/flint-v1.0:free","Flint (free)","recursive",262144,0,0,0],
-  ["reflection/beam-1.0-501b-a23b","Beam 1.0 501B A23B","reflection",1048576,0.25,1,0.05],
+  ["reflection/beam-1.0-501b-a23b","Beam 1.0 501B A23B","reflection",1048576,0.3,1,0.04],
   ["rekaai/reka-edge","Reka Edge","rekaai",16384,0.1,0.1,0],
   ["rekaai/reka-flash-3","Reka Flash 3","rekaai",65536,0.1,0.2,0],
   ["relace/relace-apply-3","Relace Apply 3","relace",256000,0.85,1.25,0],
@@ -466,7 +465,7 @@ export const GENERATED_MODELS: ModelRow[] = [
   ["z-ai/glm-5","GLM 5","z-ai",204800,1,3.2,0.2],
   ["z-ai/glm-5-turbo","GLM 5 Turbo","z-ai",202752,1.2,4,0.24],
   ["z-ai/glm-5.1","GLM 5.1","z-ai",204800,1.4,4.4,0.26],
-  ["z-ai/glm-5.2","GLM 5.2","z-ai",1048576,0.62,2.42,0.14],
+  ["z-ai/glm-5.2","GLM 5.2","z-ai",1048576,0.007,6.8,0.006],
   ["z-ai/glm-5.2:batch","GLM 5.2 (batch)","z-ai",1048576,0.322,0.989,0.109],
   ["z-ai/glm-5.3","GLM 5.3","z-ai",1048576,0.0699,1.4,0.0689],
   ["z-ai/glm-5.3-flash","GLM 5.3 Flash","z-ai",1048576,0.15,0.5,0.03],
