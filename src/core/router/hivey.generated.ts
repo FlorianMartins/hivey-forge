@@ -7,7 +7,7 @@
 //
 // The rules live in src/core/router/curate.ts, with their tests. Read them there before doubting a row.
 
-export const HIVEY_GENERATED_AT = "2026-11-28";
+export const HIVEY_GENERATED_AT = "2026-12-01";
 
 /**
  * Roles where a dearer preset resolved to the same model as a cheaper one, on the day this ran.
@@ -28,10 +28,10 @@ export const HIVEY_ROUTING: Record<string, Record<string, string>> = {
     "completion": "nvidia/nemotron-3.5-super-vl:free"
   },
   "hivey/smart": {
-    "chore": "upstage/solar-mini-4-5",
+    "chore": "deepseek/deepseek-v4.1-flash-1017",
     "everyday": "google/gemini-4-hydrogen",
     "deep": "google/gemini-4-neon",
-    "completion": "upstage/solar-mini-4-5"
+    "completion": "deepseek/deepseek-v4.1-flash-1017"
   },
   "hivey": {
     "chore": "anthropic/claude-haiku-5.5",
