@@ -7,7 +7,7 @@
 //
 // The rules live in src/core/router/curate.ts, with their tests. Read them there before doubting a row.
 
-export const HIVEY_GENERATED_AT = "2026-12-01";
+export const HIVEY_GENERATED_AT = "2026-12-02";
 
 /**
  * Roles where a dearer preset resolved to the same model as a cheaper one, on the day this ran.
@@ -22,14 +22,14 @@ export const HIVEY_OVERLAPS: string[] = [];
 /** variant → role → model id. */
 export const HIVEY_ROUTING: Record<string, Record<string, string>> = {
   "hivey/free": {
-    "chore": "nvidia/nemotron-3.5-super-vl:free",
+    "chore": "scaledown/toolcall:free",
     "everyday": "nvidia/nemotron-3.5-super-vl:free",
     "deep": "nvidia/nemotron-3.5-super-vl:free",
-    "completion": "nvidia/nemotron-3.5-super-vl:free"
+    "completion": "scaledown/toolcall:free"
   },
   "hivey/smart": {
     "chore": "deepseek/deepseek-v4.1-flash-1017",
-    "everyday": "google/gemini-4-hydrogen",
+    "everyday": "z-ai/glm-5.4",
     "deep": "google/gemini-4-neon",
     "completion": "deepseek/deepseek-v4.1-flash-1017"
   },
